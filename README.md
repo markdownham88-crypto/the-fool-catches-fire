@@ -1,0 +1,24 @@
+# The Fool Catches Fire
+
+An organisational ludology, with a disputation in twenty-five questions, a quodlibet, a catena and a film.
+
+Mark Downham, Principia Humanitatis.
+
+👉 **Read it here: https://markdownham88-crypto.github.io/the-fool-catches-fire/**
+
+## What is in it
+
+- *Organisational Ludology* in full, with the Northfield experiments, Bion, Foulkes, Stacey, Shaw, Mowles, Laing, Ballard, Carse and the Jesuits of 1539
+- Three books and twenty-five questions, each with its objections and replies
+- Moving figures that can be touched, enlarged and worked from the keyboard
+- Over sixteen hundred cards that turn over, most of them with links
+- A finder that searches by word, phrase, sound, pattern, year, author or character, and has a list of ideas in twenty-four languages besides English
+
+## Ways to read it
+
+- **Online:** follow the link above.
+- **Offline:** download `index.html` and open it in a browser. The whole book is in that one file.
+- **Without scripts:** every word is shown and every card lies open.
+- **On paper:** print it from the browser, or save it as a PDF. It runs to nearly four hundred pages.
+
+© Mark Downham
