@@ -12,6 +12,9 @@ Mark Downham, Principia Humanitatis.
 - Three books and twenty-five questions, each with its objections and replies
 - Moving figures that can be touched, enlarged and worked from the keyboard
 - Over sixteen hundred cards that turn over, most of them with links
+- A night piece after every question, in which the book argues with itself
+- A map of the whole, worked out from its own links
+- Every source listed in full
 - A finder that searches by word, phrase, sound, pattern, year, author or character, and has a list of ideas in twenty-four languages besides English
 
 ## Ways to read it
