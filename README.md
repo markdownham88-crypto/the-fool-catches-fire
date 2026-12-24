@@ -19,6 +19,7 @@ Mark Downham, Principia Humanitatis.
 - Over sixteen hundred cards that turn over, most of them with links
 - A night piece after every question, in which the book argues with itself
 - A map of the whole, worked out from its own links
+- A living map of the argument: eighteen claims, the evidence for them and the objections, with routes between ideas, and a way to try and sink it
 - Every source listed in full
 - A finder that searches by word, phrase, sound, pattern, year, author or character, and has a list of ideas in twenty-four languages besides English
 
