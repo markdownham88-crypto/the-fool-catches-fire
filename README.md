@@ -1,5 +1,7 @@
 # The Fool Catches Fire
 
+**In Defence of Fools as Troublemakers**, after Charlan Nemeth: on the power of dissent.
+
 On flow in extreme teaming, with mavericks, fools, heretics and others who won’t dance. An organisational ludology, with a disputation in twenty-five questions, a quodlibet, a catena and a film.
 
 Mark Downham, Principia Humanitatis.
@@ -9,6 +11,7 @@ Mark Downham, Principia Humanitatis.
 ## What is in it
 
 - *Organisational Ludology* in full, with the Northfield experiments, Bion, Foulkes, Stacey, Shaw, Mowles, Laing, Ballard, Carse and the Jesuits of 1539
+- The spine: Charlan Nemeth’s *In Defense of Troublemakers* (Basic Books, 2018), read chapter by chapter, with the Fool put in and the case against. The book is independent of her and her publisher
 - Six books and twenty-five questions, each with its objections and replies
 - A crew of sixteen, from the Maverick to the Business Anarchist, who turn up in every chapter
 - Fool’s Talk as a practice, with a memo to heckle, a meeting to play and a team to seat
