@@ -15,7 +15,7 @@ Mark Downham, Principia Humanitatis.
 - Six books and twenty-five questions, each with its objections and replies
 - A crew of sixteen, from the Maverick to the Business Anarchist, who turn up in every chapter
 - Fool’s Talk as a practice, with a memo to heckle, a meeting to play and a team to seat
-- Moving pictures that can be touched, enlarged and worked from the keyboard, with people made of fire
+- Moving pictures that can be touched, enlarged and worked from the keyboard, in which every person is a feather
 - Over sixteen hundred cards that turn over, most of them with links
 - A night piece after every question, in which the book argues with itself
 - A map of the whole, worked out from its own links
