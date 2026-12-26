@@ -1,33 +1,43 @@
 # The Fool Catches Fire
 
-**In Defence of Fools as Troublemakers**, after Charlan Nemeth: on the power of dissent.
+**An Organisational Ludology**
 
-On flow in extreme teaming, with mavericks, fools, heretics and others who won’t dance. An organisational ludology, with a disputation in twenty-five questions, a quodlibet, a catena and a film.
+Every organisation is a game, or rather several, going on at once in the same building. This book is about the games that organisations play, the people who won’t play them as they’re told, and what happens if you put those people in one team.
 
 Mark Downham, Principia Humanitatis.
 
 👉 **Read it here: https://markdownham88-crypto.github.io/the-fool-catches-fire/**
 
-## What is in it
+## The eight books
 
-- *Organisational Ludology* in full, with the Northfield experiments, Bion, Foulkes, Stacey, Shaw, Mowles, Laing, Ballard, Carse and the Jesuits of 1539
-- The spine: Charlan Nemeth’s *In Defense of Troublemakers* (Basic Books, 2018), read chapter by chapter, with the Fool put in and the case against. The book is independent of her and her publisher
-- Six books and twenty-five questions, each with its objections and replies
-- A crew of sixteen, from the Maverick to the Business Anarchist, who turn up in every chapter
-- Fool’s Talk as a practice, with a memo to heckle, a meeting to play and a team to seat
-- Moving pictures that can be touched, enlarged and worked from the keyboard, in which every person is a feather
-- Over sixteen hundred cards that turn over, most of them with links
-- A night piece after every question, in which the book argues with itself
-- A map of the whole, worked out from its own links
-- A living map of the argument: eighteen claims, the evidence for them and the objections, with routes between ideas, and a way to try and sink it
+1. **Ludology.** What game is this, who made the rules, and who may leave?
+2. **Extreme Teaming.** Flow, and a crew of sixteen who won’t be led, from the Maverick to the Business Anarchist.
+3. **Nemeth.** What Charlan Nemeth found out about dissent, read chapter by chapter, with the case against. The book is independent of her and her publisher.
+4. **The Questions.** Twenty-five of them, each with its objections and replies.
+5. **The Turn.**
+6. **The Leap.**
+7. **The Long Argument.** Northfield, Bion, Foulkes, Mead, Elias, Stacey, Shaw and Mowles, to and fro.
+8. **Fool’s Talk.** A practice, with a memo to heckle, a meeting to play and a team to seat.
+
+## New
+
+- **How to read this book**, with help from Peter Hammill and Chris Mowles
+- **Four pillars, and five that aren’t there:** Mowles’s post of June 2018, read closely
+- **Four pillars, set going:** what happens to them when you let them play, with eight drawings that can be worked by hand, twelve tests and twenty-four cards
+
+## What else is in it
+
+- Drawings that can be touched and worked. None of them has a human figure in it
+- Cards that turn over, with references and links on the back
+- A map of the whole, and a living map of the argument, with a way to try and sink it
+- A finder that searches by word, phrase, sound, pattern, year, author or character, and in many languages
 - Every source listed in full
-- A finder that searches by word, phrase, sound, pattern, year, author or character, and has a list of ideas in twenty-four languages besides English
 
 ## Ways to read it
 
-- **Online:** follow the link above.
+- **Online:** follow the link above. It’s made for a phone as well as a large screen.
 - **Offline:** download `index.html` and open it in a browser. The whole book is in that one file.
 - **Without scripts:** every word is shown and every card lies open.
-- **On paper:** print it from the browser, or save it as a PDF. It runs to nearly four hundred pages.
+- **On paper:** print it from the browser, or save it as a PDF. It’s very long.
 
 © Mark Downham
