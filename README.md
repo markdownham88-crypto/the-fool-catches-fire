@@ -24,6 +24,9 @@ Mark Downham, Principia Humanitatis.
 - **How to read this book**, with help from Peter Hammill and Chris Mowles
 - **Four pillars, and five that aren’t there:** Mowles’s post of June 2018, read closely
 - **Four pillars, set going:** what happens to them when you let them play, with eight drawings that can be worked by hand, twelve tests and twenty-four cards
+- **Why does Mowles call it magic?** What he means by *magico-mythical*, where he got it, and what can be said against it
+- **What rough beast:** Yeats, and why he was nearly left out
+- **How to film a hill:** Turner, the Pre-Raphaelites, Hopkins and Donald Davies
 
 ## What else is in it
 
