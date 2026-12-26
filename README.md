@@ -21,6 +21,7 @@ Mark Downham, Principia Humanitatis.
 
 ## New
 
+- **There are no outside observers.** The first page has a space in it. Whatever you write there pulls you into the text: the page is rebuilt round your words, the books change their order, and you’ll find yourself quoted in the chapters. It all happens on your own device, nothing’s sent anywhere, and you can put it back
 - **How to read this book**, with help from Peter Hammill and Chris Mowles
 - **Four pillars, and five that aren’t there:** Mowles’s post of June 2018, read closely
 - **Four pillars, set going:** what happens to them when you let them play, with eight drawings that can be worked by hand, twelve tests and twenty-four cards
