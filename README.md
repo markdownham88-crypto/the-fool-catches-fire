@@ -21,7 +21,7 @@ Mark Downham, Principia Humanitatis.
 
 ## New
 
-- **There are no outside observers.** The first page has a space in it. Whatever you write there pulls you into the text. The passages that have your words in them light up, the page is rebuilt round you, the books change their order, and you’ll find yourself quoted in the chapters. You can choose who answers, the Fool, the Dissenter, the Heretic or the Sphinx, and answer back. What you write stays on your own device, and you can put it all back
+- **There are no outside observers.** The first page has a space in it. Whatever you write there pulls you into the text. The passages that have your words in them light up, the page is rebuilt round you, the books change their order, and you’ll find yourself quoted in the chapters. Write in any language you like, and it answers in that one: it has 37 besides English, among them traditional and simplified Chinese (用任何語言寫都可以。用任何语言写都可以。). You can choose who answers, the Fool, the Dissenter, the Heretic or the Sphinx, and answer back. What you write stays on your own device, and you can put it all back
 - **Nobody’s outside:** the argument behind it, in full
 - **How to read this book**, with help from Peter Hammill and Chris Mowles
 - **Four pillars, and five that aren’t there:** Mowles’s post of June 2018, read closely
