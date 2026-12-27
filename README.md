@@ -21,6 +21,9 @@ Mark Downham, Principia Humanitatis.
 
 ## New
 
+- **Three kinds of hole.** Ronald Burt on structural holes, set beside Peter Hammill and Chris Mowles, with a figure in which you stand in the gap and your constraint is worked out as you go.
+- **What’s hiding in there?** Shaw, Milligan, Hammill, Mowles, Pinter, Laing and others on what’s in a pause. Put your finger on one and hold it open.
+- **Forty-four new cards** in two tables, and the songs are now kingfisher feathers.
 - **Moving about.** There’s a bar at the thumb: back, forward, the chapter before and the chapter after. Drag along the middle of it and you fly through the whole book.
 - **The desert, all the way round.** Something’s coming, and it moves when you leave it alone.
 - **The Chinese cards.** Fifty-eight of them, each with a passage in Chinese and in English, what lies behind the word, references and links.
