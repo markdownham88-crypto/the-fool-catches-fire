@@ -21,6 +21,12 @@ Mark Downham, Principia Humanitatis.
 
 ## New
 
+- **What sort of thing is it?** Chris Rodgers and Ralph Stacey say that an organisation’s only conversation, and more conversation. Is it a thing at all? With the Montreal school, a King who’s gone to bed, five people who don’t agree, and a whirlpool that you can write down, repopulate and send to sleep.
+- **There’s nothing to apply.** Stacey’s *Tools and Techniques of Leadership and Management*, read from cover to cover.
+- **Conversations, and more conversations.** Both of Rodgers’s books, read from cover to cover, and a corridor in which you’ve got till Friday.
+- **What shall we do on Monday?** Complex responsive, complex social and complex phronetic process, and where Foulkes, Stacey, Rodgers and Mowles end up.
+- **What does it rest on?** is more than twice as long, and has a fourth answer that you can walk on.
+- **Seventy-six new cards**, each with its pages and where to read more.
 - **What does it rest on?** Foulkes says that a group’s inside a field, and Stacey that it’s only busy. A figure in which you can hush the room and see who’s right, and eleven cards.
 - **Three kinds of hole.** Ronald Burt on structural holes, set beside Peter Hammill and Chris Mowles, with a figure in which you stand in the gap and your constraint is worked out as you go.
 - **What’s hiding in there?** Shaw, Milligan, Hammill, Mowles, Pinter, Laing and others on what’s in a pause. Put your finger on one and hold it open.
