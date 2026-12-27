@@ -21,6 +21,10 @@ Mark Downham, Principia Humanitatis.
 
 ## New
 
+- **The whole text raised, and the first chapters rewritten from the ground.** Every chapter now runs in long forms. *What sort of thing is it?* and *There’s nothing to apply* are written anew, with the question and the argument first, the original lines kept in italics with a commentary under them, objections met in full, and an honest account of what has and has not been established.
+- **Where is it going?** A new chapter on the five teleologies, efficient, rationalist, formative, adaptionist and transformative: what each of them signs you up to about time, novelty, freedom and blame. With a field of lights that obeys each of them in turn.
+- **The Descent.** Three wells of light. One ordinary sentence is read through seven depths by a Fool, a scholar and a strategist.
+- **The weight of the words.** Thirty-four reversible cards, on reification, habitus, emergence, transformative causality and the rest, each with its history, its critics, references and links. The first time that any of these words occurs in a chapter or on a card, it leads there.
 - **What sort of thing is it?** Chris Rodgers and Ralph Stacey say that an organisation’s only conversation, and more conversation. Is it a thing at all? With the Montreal school, a King who’s gone to bed, five people who don’t agree, and a whirlpool that you can write down, repopulate and send to sleep.
 - **There’s nothing to apply.** Stacey’s *Tools and Techniques of Leadership and Management*, read from cover to cover.
 - **Conversations, and more conversations.** Both of Rodgers’s books, read from cover to cover, and a corridor in which you’ve got till Friday.
