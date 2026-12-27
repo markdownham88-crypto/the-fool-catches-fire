@@ -21,6 +21,8 @@ Mark Downham, Principia Humanitatis.
 
 ## New
 
+- **The wells, built again.** Nine shafts in three dimensions, each with its own architecture, and the chapter’s sentence cut into every landing.
+- [Standing in the gap](https://markdownham88-crypto.github.io/the-fool-catches-fire/?v=1798413271#ol-burt) and [What’s in the pause?](https://markdownham88-crypto.github.io/the-fool-catches-fire/?v=1798413271#ol-gaps) – rewritten in full, each with a Descent of its own.
 - [What does a group rest on?](https://markdownham88-crypto.github.io/the-fool-catches-fire/?v=1798410944#cm-matrix) – the chapter on Foulkes, Stacey and the matrix, rewritten in full, with a seventh Descent and two repainted figures.
 - **The whole text raised, and the first chapters rewritten from the ground.** Every chapter now runs in long forms. *What sort of thing is it?*, *There’s nothing to apply*, *The corridor* and *What shall we do on Monday?* are written anew, with the question and the argument first, the original lines kept in italics with a commentary under them, objections met in full, and an honest account of what has and has not been established.
 - **Where is it going?** A new chapter on the five teleologies, efficient, rationalist, formative, adaptionist and transformative: what each of them signs you up to about time, novelty, freedom and blame. With a field of lights that obeys each of them in turn.
