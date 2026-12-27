@@ -21,6 +21,7 @@ Mark Downham, Principia Humanitatis.
 
 ## New
 
+- [What does a group rest on?](https://markdownham88-crypto.github.io/the-fool-catches-fire/?v=1798410944#cm-matrix) – the chapter on Foulkes, Stacey and the matrix, rewritten in full, with a seventh Descent and two repainted figures.
 - **The whole text raised, and the first chapters rewritten from the ground.** Every chapter now runs in long forms. *What sort of thing is it?*, *There’s nothing to apply*, *The corridor* and *What shall we do on Monday?* are written anew, with the question and the argument first, the original lines kept in italics with a commentary under them, objections met in full, and an honest account of what has and has not been established.
 - **Where is it going?** A new chapter on the five teleologies, efficient, rationalist, formative, adaptionist and transformative: what each of them signs you up to about time, novelty, freedom and blame. With a field of lights that obeys each of them in turn.
 - **How it looks from here.** A new chapter: complex phronesis as participatory perception, by way of phenomenology and not of epistemology, from Aristotle’s *aisthesis* to Merleau-Ponty, Waldenfels, Murdoch, Fanon and Levinas. With a cloud of lights that says one thing to Colin and another to Anne.
