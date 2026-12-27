@@ -21,6 +21,9 @@ Mark Downham, Principia Humanitatis.
 
 ## New
 
+- **Moving about.** There’s a bar at the thumb: back, forward, the chapter before and the chapter after. Drag along the middle of it and you fly through the whole book.
+- **The desert, all the way round.** Something’s coming, and it moves when you leave it alone.
+- **The Chinese cards.** Fifty-eight of them, each with a passage in Chinese and in English, what lies behind the word, references and links.
 - **There are no outside observers.** The first page has a space in it. Whatever you write there pulls you into the text. The passages that have your words in them light up, the page is rebuilt round you, the books change their order, and you’ll find yourself quoted in the chapters. Write in any language you like, and it answers in that one: it has 37 besides English, among them traditional and simplified Chinese (用任何語言寫都可以。用任何语言写都可以。). You can choose who answers, the Fool, the Dissenter, the Heretic or the Sphinx, and answer back. What you write stays on your own device, and you can put it all back
 - **Nobody’s outside:** the argument behind it, in full
 - **How to read this book**, with help from Peter Hammill and Chris Mowles
