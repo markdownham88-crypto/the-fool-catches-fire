@@ -21,6 +21,7 @@ Mark Downham, Principia Humanitatis.
 
 ## New
 
+- **What does it rest on?** Foulkes says that a group’s inside a field, and Stacey that it’s only busy. A figure in which you can hush the room and see who’s right, and eleven cards.
 - **Three kinds of hole.** Ronald Burt on structural holes, set beside Peter Hammill and Chris Mowles, with a figure in which you stand in the gap and your constraint is worked out as you go.
 - **What’s hiding in there?** Shaw, Milligan, Hammill, Mowles, Pinter, Laing and others on what’s in a pause. Put your finger on one and hold it open.
 - **Forty-seven new cards** in two tables, and the songs are now kingfisher feathers.
