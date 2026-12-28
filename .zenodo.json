@@ -1,0 +1,32 @@
+{
+  "upload_type": "publication",
+  "publication_type": "book",
+  "title": "The Fool Catches Fire: An Organisational Ludology",
+  "creators": [
+    {
+      "name": "Downham, Mark"
+    }
+  ],
+  "description": "<p><em>The Fool Catches Fire</em> is a born-digital scholarly monograph exploring organisational ludology: the formal and tacit games enacted in organisations, the possibilities opened by dissent, and the emergence of flow in extreme teaming. Drawing on complexity and process-relational thinking, including Ralph Stacey, S. H. Foulkes, George Herbert Mead, Norbert Elias and Chris Mowles, alongside Charlan Nemeth’s research on dissent, it investigates how participation, uncertainty and collective judgement shape organisational life.</p><p>The work combines extended critical argument, dialogic and literary forms, visual narratives and interactive experiments. Its browser-based architecture invites the reader to participate in and reconfigure the text, making interaction part of the scholarly method rather than an illustration of it. It belongs to the Principia Humanitatis project.</p><p>Read the <a href=\"https://markdownham88-crypto.github.io/the-fool-catches-fire/\">living interactive edition</a>. To read the archived edition offline, extract the release and open index.html in a browser.</p><p>© Mark Downham. CC BY-NC-ND 4.0 applies to original material for which the author holds rights; third-party materials remain subject to their respective rights.</p>",
+  "access_right": "open",
+  "license": "cc-by-nc-nd-4.0",
+  "keywords": [
+    "Organisational ludology",
+    "Complexity theory",
+    "Complex responsive processes",
+    "Organisational studies",
+    "Dissent",
+    "Extreme teaming",
+    "Digital humanities",
+    "Interactive monograph",
+    "Process-relational philosophy"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "https://markdownham88-crypto.github.io/the-fool-catches-fire/",
+      "relation": "isVersionOf",
+      "scheme": "url"
+    }
+  ]
+}
