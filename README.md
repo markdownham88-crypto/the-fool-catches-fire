@@ -21,13 +21,13 @@ Mark Downham, Principia Humanitatis.
 
 ## New
 
-- [The Drift](https://markdownham88-crypto.github.io/the-fool-catches-fire/?v=1798469246#ol-drift) – what we are in when nobody has a view of it. Debord’s *dérive* and Foulkes’s free-floating discussion as one practice, sitting and walking; the balcony, which is not wrong but late; starlings, Canetti, Deligny’s wander lines; the Greek verb for being borne along; the swimmer at Lüliang; and four ways to drown.
-- [Are you with us?](https://markdownham88-crypto.github.io/the-fool-catches-fire/?v=1798469246#ol-joined) – being joined, and an energetic pneumatology of groups. A joint is not a weld. What has been measured in choirs and at a fire-walk, what can only be described, and what is believed, each on its own stair.
-- [The wheel that does not turn](https://markdownham88-crypto.github.io/the-fool-catches-fire/?v=1798469246#ol-kolb) – Kolb’s learning cycle against Schön’s reflection-in-action, with drifting and the group as witnesses. Taking, breaking, making and giving sense, and how people adapt at speed.
-- [Status and biography unknown](https://markdownham88-crypto.github.io/the-fool-catches-fire/?v=1798469246#ol-situ) – rewritten, and extended: the salon, the cabaret and the situation as one self-dissolving frame, turning as a form of love, and nine sentences for a door.
-- [How did she know?](https://markdownham88-crypto.github.io/the-fool-catches-fire/?v=1798469246#ol-sphinx) – rewritten.
-- [What the wells are for](https://markdownham88-crypto.github.io/the-fool-catches-fire/?v=1798469246#ol-wells) – there are now thirteen, and at the bottom of each a kingfisher comes up out of the water with blue fire in its wings.
-- **Downham**, beside Foulkes, Stacey and Rodgers, in [the figure of the eight people](https://markdownham88-crypto.github.io/the-fool-catches-fire/?v=1798469246#fld).
+- [The Drift](https://markdownham88-crypto.github.io/the-fool-catches-fire/?v=1798469841#ol-drift) – what we are in when nobody has a view of it. Debord’s *dérive* and Foulkes’s free-floating discussion as one practice, sitting and walking; the balcony, which is not wrong but late; starlings, Canetti, Deligny’s wander lines; the Greek verb for being borne along; the swimmer at Lüliang; and four ways to drown.
+- [Are you with us?](https://markdownham88-crypto.github.io/the-fool-catches-fire/?v=1798469841#ol-joined) – being joined, and an energetic pneumatology of groups. A joint is not a weld. What has been measured in choirs and at a fire-walk, what can only be described, and what is believed, each on its own stair.
+- [The wheel that does not turn](https://markdownham88-crypto.github.io/the-fool-catches-fire/?v=1798469841#ol-kolb) – Kolb’s learning cycle against Schön’s reflection-in-action, with drifting and the group as witnesses. Taking, breaking, making and giving sense, and how people adapt at speed. With Lars Huemer’s salmon, and why giving is only ever an attempt.
+- [Status and biography unknown](https://markdownham88-crypto.github.io/the-fool-catches-fire/?v=1798469841#ol-situ) – rewritten, and extended: the salon, the cabaret and the situation as one self-dissolving frame, turning as a form of love, and nine sentences for a door.
+- [How did she know?](https://markdownham88-crypto.github.io/the-fool-catches-fire/?v=1798469841#ol-sphinx) – rewritten.
+- [What the wells are for](https://markdownham88-crypto.github.io/the-fool-catches-fire/?v=1798469841#ol-wells) – there are now thirteen, and at the bottom of each a kingfisher comes up out of the water with blue fire in its wings.
+- **Downham**, beside Foulkes, Stacey and Rodgers, in [the figure of the eight people](https://markdownham88-crypto.github.io/the-fool-catches-fire/?v=1798469841#fld).
 - **The Maverick**, on the front page, and four archetypes that take hold of your sentence word by word and answer back.
 - **The desert.** The thing in the sand goes up as a kingfisher, all of it sand, and blows away.
 - **Twenty-four new cards**, on breath and on the Drift, with references and links.
