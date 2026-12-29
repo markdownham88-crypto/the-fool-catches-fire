@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the published monograph using the preferred citation below."
+title: "The Fool Catches Fire: An Organisational Ludology"
+authors:
+  - family-names: "Downham"
+    given-names: "Mark"
+    orcid: "https://orcid.org/0009-0007-8735-9241"
+version: "1.0.0"
+date-released: 2026-12-28
+url: "https://markdownham88-crypto.github.io/the-fool-catches-fire/"
+repository-code: "https://github.com/markdownham88-crypto/the-fool-catches-fire"
+preferred-citation:
+  type: book
+  title: "The Fool Catches Fire: An Organisational Ludology"
+  authors:
+    - family-names: "Downham"
+      given-names: "Mark"
+      orcid: "https://orcid.org/0009-0007-8735-9241"
+  publisher:
+    name: "Knowledge Commons"
+  year: 2026
+  doi: "10.17613/16nye-0d474"
+  url: "https://works.hcommons.org/records/16nye-0d474"
